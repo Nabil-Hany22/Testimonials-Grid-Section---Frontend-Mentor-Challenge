@@ -44,4 +44,4 @@ A solution to the [Frontend Mentor challenge](https://www.frontendmentor.io/chal
 ---
 
 ## 🔗 Challenge Info
-This project is based on the [Frontend Mentor Recipe Page Challenge](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7).  
+This project is based on the [Frontend Mentor Testimonials Grid Challenge](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7).  
